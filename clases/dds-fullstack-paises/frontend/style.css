@@ -1,0 +1,20 @@
+.country-flag {
+    width: 50%;
+    height: auto;
+    margin-right: 10px;
+    border: 1px solid black; 
+}
+
+.country-card {
+    background: #2e2e2e;
+    color: white;
+}
+
+.titulo{
+    color: white;
+    background: transparent;
+}
+
+body{
+    background-color: #000000;
+}

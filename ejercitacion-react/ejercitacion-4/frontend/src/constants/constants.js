@@ -1,0 +1,1 @@
+export const API_URL = "http://localhost:3000/api/libros"; // Cambia esto según tu configuración de API

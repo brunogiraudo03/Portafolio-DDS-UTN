@@ -1,0 +1,24 @@
+{
+  "name": "dds-backend",
+  "version": "1.0.0",
+  "description": "backend con express",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --testTimeout=10000",
+    "dev": "nodemon index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "op": "^0.0.6",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.1"
+  }
+}

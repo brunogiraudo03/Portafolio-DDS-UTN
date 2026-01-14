@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes Reparaciones</title>
+    <link rel="stylesheet" href="../../../bootstrap/bootstrap.min.css">
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <!-- Título principal -->
+        <div class="text-center mb-4">
+            <h1>Consulta de Reparaciones</h1>
+        </div>
+
+        <!-- Búsqueda de Cliente -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Búsqueda de Cliente</h5>
+                <form class="row g-3">
+                    <div class="col-md-10">
+                        <label for="cliente" class="form-label">Cliente:</label>
+                        <input type="text" class="form-control" id="cliente" placeholder="Ingrese nombre de cliente...">
+                    </div>
+                    <div class="col-md-2 d-flex align-items-end">
+                        <button type="button" class="btn btn-primary w-100">
+                            <i class="bi bi-search"></i> Consultar
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Tabla de Reparaciones Registradas -->
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Reparaciones Registradas</h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Id Rep.</th>
+                                <th>Fecha Rec.</th>
+                                <th>Cliente</th>
+                                <th>Tipo Equipo</th>
+                                <th>Descripción Problema</th>
+                                <th>Estado</th>
+                                <th>Costo Est.</th>
+                                <th>Pagado</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabla-reparaciones">
+                            <!-- Las filas se generarán dinámicamente desde el backend -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
